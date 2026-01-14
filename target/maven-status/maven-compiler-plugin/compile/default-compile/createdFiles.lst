@@ -1,0 +1,6 @@
+ec\edu\espoch\imc\modelo\objetos\Persona.class
+module-info.class
+ec\edu\espoch\imc\App.class
+ec\edu\espoch\imc\modelo\implementacion\Personas.class
+ec\edu\espoch\imc\modelo\interfaces\IPersonas.class
+ec\edu\espoch\imc\controller\interfaces\PrimaryController.class
