@@ -4,12 +4,13 @@ import ec.edu.espoch.imc.modelo.interfaces.IPersonas;
 import ec.edu.espoch.imc.modelo.objetos.Persona;
 
 public class Personas implements IPersonas{
+    
     public String calcularImc(Persona persona){
         String respuesta = "";
         double valor = calcular(persona.getAltura(),persona.getPeso());
         if (valor < 16.5){
             respuesta = "delgado";
-        }else if (valor >= 16.5 || valor <= 24){
+        }else if (valor >= 16.5 && valor <= 24){
             respuesta = "normal";
         }else{
             respuesta = "sobrepeso";

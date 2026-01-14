@@ -12,8 +12,8 @@
       <Label text="Altura (m)    " />
       <TextField fx:id="txtAltura" promptText="Ingrese su altura" />
       <Label text="Peso (kg)     " />
-      <TextField fx:id="txtMasa" promptText="Ingrese su peso" />
-      <Button fx:id="btnPrimary" onAction="#switchToSecondary" text="Calcular" />
+      <TextField fx:id="txtPeso" promptText="Ingrese su peso" />
+      <Button fx:id="btnPrimary" onAction="#capturarDatos" text="Calcular" />
       <Label fx:id="lbRespuesta" text="Resultado" />
    </children>
    <padding>
